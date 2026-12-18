@@ -1,0 +1,9 @@
+services:
+  holamundo:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: holamundo
+    ports:
+      - "9090:8080"
+    restart: unless-stopped
